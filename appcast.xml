@@ -3,6 +3,14 @@
   <channel>
     <title>Talkback</title>
     <item>
+      <title>0.5.0</title>
+      <pubDate>Tue, 15 Dec 2026 15:52:36 GMT</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/chrisgachot/talkback-releases/releases/download/v0.5.0/Talkback-0.5.0.dmg" sparkle:edSignature="H5faiui8JtIH0VTAFpGboNFKz5ZGG8585Pc36eZpLYPhtjzmkAgllESzNDGEwm5nPrjNmQxdKHCq02+M6l7xCw==" length="5403444" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.4.1</title>
       <pubDate>Wed, 25 Nov 2026 14:00:30 GMT</pubDate>
       <sparkle:version>23</sparkle:version>
