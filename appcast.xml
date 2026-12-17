@@ -3,6 +3,15 @@
   <channel>
     <title>Talkback</title>
     <item>
+      <title>0.5.1</title>
+      <description><![CDATA[<h3>What&#x27;s new in Talkback 0.5.1</h3><ul><li><b>Letting go sends again.</b> Claude now turns its voice button into a &quot;Stop dictation&quot; button while recording. Talkback did not recognise it, so Claude kept listening and longer messages were not sent.</li></ul>]]></description>
+      <pubDate>Thu, 17 Dec 2026 18:57:39 GMT</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/chrisgachot/talkback-releases/releases/download/v0.5.1/Talkback-0.5.1.dmg" sparkle:edSignature="meycrnCvflpoSt3pfWw401IHewcWUZvEnemWDK/xNvsqc2xHMcjrnV3wiqnTwbbjfE04DlQqnhKJi/6SFP0JAw==" length="5403645" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.5.0</title>
       <description><![CDATA[<h3>What&#x27;s new in Talkback 0.5.0</h3><ul><li><b>Claude&#x27;s own voice works again.</b> A Claude update renamed its voice button, so Talkback had been falling back to macOS Dictation.</li><li><b>The panel stays put.</b> It no longer jumps to the top left of the screen when MORE opens or MODE changes.</li><li><b>Hands-free</b> (Beta features): hold the top button and squeeze the lever, and listening stays on with both let go. Squeeze and let go again to stop. Needs the mic updated (Update mic in the panel).</li><li><b>Setup is clearer:</b> it says when your Mac may ask about the mic&#x27;s drive or ask to identify a keyboard, and what the reset button and orange dial are.</li><li><b>New look:</b> the TALKBACK plate in the panel drawing, and a new app icon.</li></ul><p>After updating, open the panel and click <b>Update mic</b> to bring your mic up to date (about 90 seconds).</p>]]></description>
       <pubDate>Tue, 15 Dec 2026 15:52:36 GMT</pubDate>
