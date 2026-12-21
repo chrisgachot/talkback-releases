@@ -3,6 +3,15 @@
   <channel>
     <title>Talkback</title>
     <item>
+      <title>0.5.2</title>
+      <description><![CDATA[<h3>What&#x27;s new in Talkback 0.5.2</h3><ul><li><b>Cycle modes (Beta).</b> Set a side button to Cycle modes and each press moves the lever to the next mode in your list, such as Claude, Any app and ChatGPT. A pop-up at the bottom of the screen shows the new mode. Pick the modes and their order in the CYCLE row on the panel.</li><li><b>ChatGPT&#x27;s own voice.</b> With ONE APP set to ChatGPT and VOICE on Claude, the lever now uses ChatGPT&#x27;s own dictation instead of Siri. Letting go finishes it and sends. It uses ChatGPT&#x27;s shortcut, Shift-Command-D, so keep that set in ChatGPT&#x27;s Settings › Voice.</li><li><b>App switcher.</b> A side button can open a panel of your open apps. Each press moves to the next one, and a short pause brings it forward, or click one. It is the bottom button&#x27;s default in ANY APP mode.</li><li><b>Erase while talking.</b> Pressing Erase while still holding the lever now cancels that dictation and takes its words back out, instead of getting confused.</li></ul>]]></description>
+      <pubDate>Mon, 21 Dec 2026 18:55:07 GMT</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/chrisgachot/talkback-releases/releases/download/v0.5.2/Talkback-0.5.2.dmg" sparkle:edSignature="zb6EIylNb42jp444gWq6LV67d2XCbeJT4TowC22fZw3jSLkCseNlrCRjDph1IQrtPs1oWO0+rIfOBoU/c77kBg==" length="5378710" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.5.1</title>
       <description><![CDATA[<h3>What&#x27;s new in Talkback 0.5.1</h3><ul><li><b>Letting go sends again.</b> Claude now turns its voice button into a &quot;Stop dictation&quot; button while recording. Talkback did not recognise it, so Claude kept listening and longer messages were not sent.</li></ul>]]></description>
       <pubDate>Thu, 17 Dec 2026 18:57:39 GMT</pubDate>
