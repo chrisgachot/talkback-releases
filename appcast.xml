@@ -3,6 +3,15 @@
   <channel>
     <title>Talkback</title>
     <item>
+      <title>0.5.3</title>
+      <description><![CDATA[<h3>What&#x27;s new in Talkback 0.5.3</h3><ul><li><b>App switcher on the bottom button everywhere.</b> In ChatGPT mode and other one-app modes the bottom button now starts as App switcher too, as in Any app mode. Buttons you have set yourself are unchanged.</li></ul>]]></description>
+      <pubDate>Mon, 21 Dec 2026 21:22:59 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/chrisgachot/talkback-releases/releases/download/v0.5.3/Talkback-0.5.3.dmg" sparkle:edSignature="+3Wq+jHl8Pru6wGWRTWaRbMNcGVMB+wHJBeHN07bTo2DExxHShAx7PNMTLVE4uESPItb7JuIXvMrN28FCR21Ag==" length="5378747" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.5.2</title>
       <description><![CDATA[<h3>What&#x27;s new in Talkback 0.5.2</h3><ul><li><b>Cycle modes (Beta).</b> Set a side button to Cycle modes and each press moves the lever to the next mode in your list, such as Claude, Any app and ChatGPT. A pop-up at the bottom of the screen shows the new mode. Pick the modes and their order in the CYCLE row on the panel.</li><li><b>ChatGPT&#x27;s own voice.</b> With ONE APP set to ChatGPT and VOICE on Claude, the lever now uses ChatGPT&#x27;s own dictation instead of Siri. Letting go finishes it and sends. It uses ChatGPT&#x27;s shortcut, Shift-Command-D, so keep that set in ChatGPT&#x27;s Settings › Voice.</li><li><b>App switcher.</b> A side button can open a panel of your open apps. Each press moves to the next one, and a short pause brings it forward, or click one. It is the bottom button&#x27;s default in ANY APP mode.</li><li><b>Erase while talking.</b> Pressing Erase while still holding the lever now cancels that dictation and takes its words back out, instead of getting confused.</li></ul>]]></description>
       <pubDate>Mon, 21 Dec 2026 18:55:07 GMT</pubDate>
